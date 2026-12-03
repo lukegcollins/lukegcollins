@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "contributions": {
   "total": 1925,
   "private_counted": 1873,
@@ -1479,6 +1479,10 @@
    [
     "2026-12-03",
     0
+   ],
+   [
+    "2026-12-04",
+    0
    ]
   ]
  },
@@ -1491,26 +1495,27 @@
    "Jupyter Notebook"
   ],
   "bytes": {
-   "Rust": 54302786,
-   "TypeScript": 38945937,
-   "Python": 22404642,
+   "Rust": 55553305,
+   "TypeScript": 40277012,
+   "Python": 24918882,
    "TeX": 8029378,
-   "HTML": 3614848,
-   "Shell": 2871992,
+   "HTML": 3626744,
+   "Shell": 3488191,
    "Java": 2060070,
-   "JavaScript": 1590408,
-   "Astro": 1313010,
-   "CSS": 739128,
+   "JavaScript": 1666194,
+   "Astro": 1387659,
+   "CSS": 745358,
    "BibTeX Style": 679349,
    "C++": 207621,
    "Sieve": 94126,
-   "Dockerfile": 28537,
+   "HCL": 50173,
+   "Dockerfile": 29033,
    "SCSS": 25747,
    "C": 25232,
    "EJS": 24739,
    "Makefile": 23954,
-   "HCL": 10694,
    "Cuda": 9874,
+   "PowerShell": 9491,
    "PostScript": 7411,
    "Perl": 6160,
    "Mermaid": 1255,
