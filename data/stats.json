@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "contributions": {
   "total": 1925,
   "private_counted": 1873,
@@ -1471,6 +1471,10 @@
    [
     "2026-12-08",
     0
+   ],
+   [
+    "2026-12-09",
+    0
    ]
   ]
  },
@@ -1483,33 +1487,37 @@
    "Jupyter Notebook"
   ],
   "bytes": {
-   "Rust": 57713649,
-   "TypeScript": 48112892,
-   "Python": 26514447,
+   "Rust": 58355763,
+   "TypeScript": 49644604,
+   "Python": 26630671,
    "HTML": 15197157,
    "TeX": 8029378,
-   "Shell": 4046749,
-   "JavaScript": 2547415,
+   "Shell": 4076290,
+   "JavaScript": 2801881,
    "Java": 2060070,
-   "Astro": 1923128,
+   "Astro": 1928287,
    "CSS": 973320,
-   "Kotlin": 825619,
+   "Kotlin": 825888,
    "BibTeX Style": 679349,
-   "C++": 207621,
+   "C++": 256719,
    "Sieve": 123652,
-   "HCL": 86979,
+   "HCL": 87032,
+   "CMake": 39500,
    "Dockerfile": 29383,
+   "C": 28208,
    "SCSS": 25747,
-   "C": 25232,
    "EJS": 24739,
    "Makefile": 23954,
+   "Dart": 12569,
    "Cuda": 9874,
    "PowerShell": 9490,
    "PostScript": 7411,
    "Perl": 6160,
+   "Swift": 4088,
    "Mermaid": 1255,
    "GLSL": 392,
-   "Batchfile": 79
+   "Batchfile": 79,
+   "Objective-C": 76
   }
  }
 }
