@@ -84,7 +84,7 @@ See [ORCID](https://orcid.org/0009-0002-7771-1081) and [Google Scholar](https://
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity/languages-dark.svg"><img alt="Top languages by bytes." src="assets/activity/languages-light.svg" width="400"></picture>
 </p>
 
-1,925 contributions in the last 12 months, private work included. Top languages by bytes across my own repositories and dynamis-group's, private ones included, notebooks left out: Rust 33.6%, TypeScript 28.8%, Python 15.6%, HTML 8.7%.
+1,925 contributions in the last 12 months, private work included. Top languages by bytes across my own repositories and dynamis-group's, private ones included, notebooks left out: Rust 33.8%, TypeScript 28.9%, Python 15.5%, HTML 8.7%.
 <!-- ACTIVITY:END -->
 
 <p align="center"><samp>ORCID 0009-0002-7771-1081 · Australia · refreshed daily</samp></p>
