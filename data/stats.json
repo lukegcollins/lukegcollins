@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "contributions": {
   "total": 1905,
   "private_counted": 1822,
@@ -1483,6 +1483,10 @@
    [
     "2026-12-25",
     0
+   ],
+   [
+    "2026-12-26",
+    0
    ]
   ]
  },
@@ -1495,22 +1499,22 @@
    "Jupyter Notebook"
   ],
   "bytes": {
-   "Rust": 122880403,
-   "TypeScript": 93514526,
-   "Python": 30306849,
-   "HTML": 15413039,
+   "Rust": 123530676,
+   "TypeScript": 98928572,
+   "Python": 31128583,
+   "HTML": 15413136,
    "TeX": 8029378,
-   "Shell": 6560705,
-   "JavaScript": 4135237,
-   "Astro": 3561149,
+   "Shell": 6560861,
+   "JavaScript": 4195823,
+   "Astro": 3778292,
    "Java": 2060070,
    "CSS": 1792080,
-   "Kotlin": 943823,
+   "Kotlin": 943626,
+   "Dart": 701223,
    "BibTeX Style": 679349,
-   "Dart": 649961,
    "C++": 261600,
    "Sieve": 247343,
-   "HCL": 202002,
+   "HCL": 202718,
    "C": 53392,
    "Dockerfile": 51322,
    "CMake": 39492,
